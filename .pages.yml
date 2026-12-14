@@ -1,0 +1,76 @@
+media:
+  input: static/img
+  output: /img
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: startseite
+    label: Startseite
+    type: file
+    path: hugo.yaml
+    operations: false
+    fields:
+      - name: params
+        label: Startseiteninhalte
+        type: object
+        fields:
+          - name: hero
+            label: Einstieg
+            type: object
+            fields:
+              - { name: intro, label: Einleitung, type: string }
+              - { name: title, label: Überschrift, type: string, required: true }
+              - { name: content, label: Text, type: text }
+              - { name: image, label: Profilbild, type: image, required: true }
+              - name: button
+                label: Schaltfläche
+                type: object
+                fields:
+                  - { name: name, label: Beschriftung, type: string, required: true }
+                  - { name: url, label: Linkziel, type: string, required: true }
+          - name: about
+            label: IT-Know-how
+            type: object
+            fields:
+              - { name: title, label: Überschrift, type: string, required: true }
+              - { name: content, label: Text, type: text }
+          - name: achievements
+            label: Erfahrung
+            type: object
+            fields:
+              - { name: title, label: Überschrift, type: string, required: true }
+              - name: items
+                label: Karten
+                type: object
+                list: true
+                fields:
+                  - { name: title, label: Titel, type: string, required: true }
+                  - { name: content, label: Text, type: text }
+                  - { name: image, label: Bild, type: image }
+          - name: contact
+            label: Kontakt
+            type: object
+            fields:
+              - { name: title, label: Überschrift, type: string, required: true }
+              - { name: content, label: Text, type: text }
+              - { name: btnName, label: Schaltflächentext, type: string, required: true }
+              - { name: btnLink, label: Linkziel, type: string, required: true }
+
+  - name: seiten
+    label: Seiten
+    type: collection
+    path: content
+    operations: false
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: body
+        label: Seiteninhalt
+        type: code
+        options:
+          format: markdown
