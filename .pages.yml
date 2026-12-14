@@ -1,0 +1,20 @@
+media:
+  input: static/img
+  output: /img
+
+content:
+  - name: seiten
+    label: Seiten
+    type: collection
+    path: content
+    operations: false
+    fields:
+      - name: title
+        label: Titel
+        type: string
+        required: true
+      - name: body
+        label: Seiteninhalt
+        type: code
+        options:
+          format: markdown
