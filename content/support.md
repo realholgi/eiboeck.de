@@ -1,13 +1,12 @@
 ---
-title: "Support"
+title: Support
 ---
+Hier können Sie HopToDesk QuickSupport für die Fernwartung herunterladen.
 
-Hier können Sie TeamViewer QuickSupport für die Fernwartung herunterladen.
-
-## TeamViewer QuickSupport
+## HopToDesk QuickSupport
 
 Klicken Sie auf das Bild oder den Link, um den Download zu starten.
 
-[![TeamViewer Download](/img/teamviewer.png)](https://get.teamviewer.com/eedv11)
+[![HopToDesk Download](/img/teamviewer.png)](https://dashboard.hoptodesk.com/downloads/custom-builds/8917/eedvquicksupport.exe)
 
-[**TeamViewer QuickSupport herunterladen**](https://get.teamviewer.com/eedv11)
+[**HopToDesk QuickSupport herunterladen**](https://dashboard.hoptodesk.com/downloads/custom-builds/8917/eedvquicksupport.exe)
