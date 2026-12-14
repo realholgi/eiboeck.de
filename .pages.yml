@@ -64,6 +64,12 @@ content:
     type: collection
     path: content
     operations: false
+    view:
+      fields: [title]
+      sort: [title]
+      default:
+        sort: title
+        order: asc
     fields:
       - name: title
         label: Titel
